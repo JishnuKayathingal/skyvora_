@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skyvoraqa.com/sitemap.xml
+Sitemap: https://www.skyvoraqa.com/sitemap.xml
